@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Khan",
+    "specialty": "Cardiologist",
+    "experience": "12 Years",
+    "availability": "Mon - Fri, 9AM - 5PM",
+    "image": "/public/dr1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Ali Raza",
+    "specialty": "Dermatologist",
+    "experience": "9 Years",
+    "availability": "Tue - Sat, 10AM - 4PM",
+    "image": "/public/dr2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Fatima Noor",
+    "specialty": "Pediatrician",
+    "experience": "15 Years",
+    "availability": "Mon - Fri, 8AM - 2PM",
+    "image": "/public/dr3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Ahmed Malik",
+    "specialty": "Orthopedic Surgeon",
+    "experience": "11 Years",
+    "availability": "Wed - Sun, 11AM - 6PM",
+    "image": "/public/dr4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Hina Shah",
+    "specialty": "Neurologist",
+    "experience": "10 Years",
+    "availability": "Mon - Thu, 12PM - 7PM",
+    "image": "/public/dr6.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Kamran Iqbal",
+    "specialty": "ENT Specialist",
+    "experience": "8 Years",
+    "availability": "Mon - Fri, 9AM - 3PM",
+    "image": "/public/dr8.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Sana Abbas",
+    "specialty": "Gynecologist",
+    "experience": "14 Years",
+    "availability": "Tue - Sat, 10AM - 5PM",
+    "image": "/public/dr9.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Bilal Hussain",
+    "specialty": "General Physician",
+    "experience": "7 Years",
+    "availability": "Mon - Fri, 8AM - 6PM",
+    "image": "/public/dr10.jpg"
+  },
+
+
+    {
+    "id": 9,
+    "name": "Dr. umaiara Abbas",
+    "specialty": "Gynecologist",
+    "experience": "14 Years",
+    "availability": "Tue - Sat, 10AM - 5PM",
+    "image": "/public/dr11.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Dr. ali Hussain",
+    "specialty": "General Physician",
+    "experience": "72 Years",
+    "availability": "Mon - Fri, 8AM - 6PM",
+    "image": "/public/dr13.jpg"
+  },
+
+   {
+    "id": 11,
+    "name": "Dr. amna",
+    "specialty": "Gynecologist",
+    "experience": "14 Years",
+    "availability": "Tue - Sat, 10AM - 5PM",
+    "image": "/public/dr14.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Umar",
+    "specialty": "General Physician",
+    "experience": "72 Years",
+    "availability": "Mon - Fri, 8AM - 6PM",
+    "image": "/public/dr16.jpg"
+  }
+ 
+]

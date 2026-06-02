@@ -1,0 +1,21 @@
+{
+    "mainobj":{
+  "summary": {
+    "appointmentsToday": 12,
+    "totalPatients": 540,
+    "pendingReports": 8,
+    "staffOnDuty": 4
+  },
+  "appointments": [
+    { "name": "John Doe", "time": "09:00", "reason": "Fever", "status": "Completed" },
+    { "name": "Mary Smith", "time": "10:30", "reason": "Checkup", "status": "Pending" }
+  ],
+  "recentPatients": [
+    { "name": "Ali Hasan", "lastVisit": "12 Sept" },
+    { "name": "Sara Malik", "lastVisit": "10 Sept" },
+    { "name": "Bilal Hussain", "lastVisit": "8 Sept" },
+       { "Time": "11 Am", "dat": "10 Sept" }
+  ]
+ 
+}
+}

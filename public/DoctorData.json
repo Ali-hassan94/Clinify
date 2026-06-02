@@ -1,0 +1,17 @@
+{
+  "arrdata": [
+    {
+      "id": 1,
+      "name": "Ali Hassan",
+      "type": "Specialist",
+      "place": "Block1 Room No 12",
+      "Appointment": "You can also get an online appointment from this website",
+      "Address": {
+        "Street": "Street no 17 Freed Town Sahiwal",
+        "City": "Sahiwal",
+        "Hospital": "Siwal Hospital Sahiwal",
+        "Country": "Pakistan"
+      }
+    }
+  ]
+}
